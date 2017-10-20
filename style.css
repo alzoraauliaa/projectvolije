@@ -577,6 +577,7 @@ main li {
     display: block;
     width: 100%;
     max-width: 100%;
+    border-radius: 10px;
     height: auto;
 }
 
@@ -973,8 +974,8 @@ footer.site-footer {
 
 .footer-logos img {
     display: block;
-    width: 68px;
-    height: 68px;
+    width: 90px;
+    height: 90px;
     object-fit: contain;
 }
 
