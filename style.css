@@ -817,7 +817,7 @@ main li {
 
 .registration-logo {
     display: block;
-    width: 200%;
+    width: 85%;
     max-width: 500px;
     height: auto;
     justify-self: center;
@@ -1329,6 +1329,7 @@ main.halaman-materi ul li p {
 .modal-gambar-box img {
     max-width: 100%;
     max-height: 100%;
+    border-radius: 26px;
     object-fit: contain;
 }
 
