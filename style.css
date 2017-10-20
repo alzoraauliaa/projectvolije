@@ -665,7 +665,7 @@ main li {
 
 .member-biodata strong {
     display: inline-block;
-    min-width: 152px;
+    min-width: 70px;
     color: #202a38;
 }
 
