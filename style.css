@@ -6816,3 +6816,8 @@ main.halaman-prestasi article:hover {
         animation: none;
     }
 }
+
+#structure-search::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+}
