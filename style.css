@@ -777,14 +777,14 @@ main li {
 /* --- FOOTER --- */
 footer.site-footer {
     display: grid;
-    grid-template-columns: minmax(120px, 0.7fr) minmax(220px, 1fr) minmax(
+    grid-template-columns: minmax(240px, 0.9fr) minmax(220px, 1fr) minmax(
             0,
             1.4fr
         );
     align-items: center;
     gap: clamp(20px, 4vw, 48px);
-    min-height: 220px;
-    padding: 36px 5%;
+    min-height: 170px;
+    padding: 24px 5%;
     background-color: #0b1f3a;
     border-top: 1px solid rgba(255, 255, 255, 0.18);
     color: #ffffff;
@@ -794,14 +794,14 @@ footer.site-footer {
     display: flex;
     align-items: center;
     justify-content: flex-start;
+    gap: 10px;
 }
 
 .footer-logos img {
     display: block;
-    width: 204px;
-    height: 204px;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
-
 }
 
 .footer-contact {
@@ -847,17 +847,11 @@ footer.site-footer {
     object-fit: contain;
 }
 
-.footer-icon-whatsapp::after {
-    position: absolute;
-    bottom: -2px;
-    left: 1px;
-    width: 11px;
-    height: 11px;
-    border-bottom: 3px solid currentColor;
-    border-left: 3px solid currentColor;
-    background-color: #0b1f3a;
-    content: "";
-    transform: skew(-25deg) rotate(-12deg);
+.footer-icon-whatsapp img {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    object-fit: contain;
 }
 
 .footer-icon-instagram {
@@ -865,6 +859,12 @@ footer.site-footer {
     border-radius: 11px;
 }
 
+.footer-icon-tiktok img {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    object-fit: contain;
+}
 .footer-icon-instagram::before {
     width: 15px;
     height: 15px;
@@ -917,8 +917,8 @@ footer.site-footer {
     }
 
     .footer-logos img {
-        width: 88px;
-        height: 88px;
+        width: 60px;
+        height: 60px;
     }
 
     .footer-contact {
@@ -942,6 +942,13 @@ footer.site-footer {
         margin-left: auto;
     }
 }
+
+/* logo polije footer*/
+.footer-polije {
+    display: none;
+}
+
+
 
 /* =========================================================
    4. HALAMAN MATERI (TEKNIK DASAR VOLI & TEKNIK DASAR FISIK)
@@ -1217,12 +1224,13 @@ main.halaman-prestasi h2 {
 }
 
 main.halaman-prestasi article {
-    background-color: #d9d9d9;
+    background-color: #ffffff;
     border-radius: 32px;
     padding: 26px 30px;
     display: flex;
     gap: 28px;
     align-items: stretch;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
     transition:
         transform 0.25s ease,
         box-shadow 0.25s ease;

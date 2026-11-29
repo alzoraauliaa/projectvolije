@@ -1,295 +1,303 @@
 <!doctype html>
 <html lang="id">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <!-- Mengatur karakter encoding ke UTF-8 (mendukung teks universal) -->
-        <title>Beranda - UKM-O VOLIJE</title>
-        <!-- Judul halaman yang akan muncul di tab browser -->
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <!-- HEADER KONSISTEN: Bagian atas website yang biasanya berisi logo dan menu navigasi -->
-        <header>
-            <!-- Wadah untuk Logo dan Nama Organisasi -->
-            <div>
-                <img
-                    src="img/logo-volije.png"
-                    alt="Logo Volije"
-                    height="50"
-                    align="middle"
-                />
-                <span>VOLIJE</span>
-            </div>
-            <!-- Navigasi Menu Halaman (Navigation Bar) -->
-            <nav>
-                <ul>
-                    <li><a href="index.html">Beranda</a></li>
-                    <li><a href="profil.html">Profil UKM-O Volije</a></li>
-                    <li><a href="struktur.html">Struktur Keanggotaan</a></li>
-                    <li><a href="prestasi.html">Prestasi</a></li>
-                    <li class="dropdown">
-                        <a href="#" class="dropbtn">Materi Latihan ▾</a>
-                        <div class="dropdown-content">
-                            <a href="teknik-voli.html">Teknik Dasar Voli</a>
-                            <a href="teknik-fisik.html">Teknik Dasar Fisik</a>
-                        </div>
-                    </li>
-                    <li>
-                        <a href="pendaftaran.html">Informasi Pendaftaran</a>
-                    </li>
-                </ul>
-            </nav>
-            <hr />
-        </header>
-        <!-- MAIN KONTEN: Bagian isi utama dari halaman ini -->
-        <main>
-            <section class="home-hero" aria-labelledby="home-hero-title">
-                <p class="home-hero-eyebrow">SELAMAT DATANG</p>
-                <h1 id="home-hero-title">UKM-O VOLIJE</h1>
-                <p class="home-hero-description">
-                    Momen latihan dan kebersamaan keluarga UKM-O VOLIJE.
-                </p>
 
-                <div class="home-carousel" aria-label="Foto kegiatan UKM-O VOLIJE">
-                    <div class="home-carousel-slides" role="button" tabindex="0" aria-label="Tampilkan foto berikutnya" aria-live="polite">
-                        <article class="home-slide is-active" aria-hidden="false">
-                            <img src="img/volia.jpeg" alt="Kegiatan UKM-O VOLIJE" />
-                            <div class="home-slide-caption">
-                                <p>POLITEKNIK NEGERI JEMBER</p>
-                                <h2>Kegiatan UKM-O VOLIJE</h2>
-                                <span>Berlatih, bertumbuh, dan berprestasi bersama.</span>
-                            </div>
-                        </article>
-                        <article class="home-slide" aria-hidden="true">
-                            <img src="img/volib.jpeg" alt="Kebersamaan anggota UKM-O VOLIJE" />
-                            <div class="home-slide-caption">
-                                <p>KEBERSAMAAN DI LAPANGAN</p>
-                                <h2>Satu Tim, Satu Semangat</h2>
-                                <span>Membangun kerja sama dan sportivitas.</span>
-                            </div>
-                        </article>
-                        <article class="home-slide" aria-hidden="true">
-                            <img src="img/volic.jpeg" alt="Dokumentasi kegiatan voli UKM-O VOLIJE" />
-                            <div class="home-slide-caption">
-                                <p>GALERI KEGIATAN</p>
-                                <h2>Terus Bergerak dan Berkembang</h2>
-                                <span>Menyalurkan minat dan mengembangkan potensi.</span>
-                            </div>
-                        </article>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Mengatur karakter encoding ke UTF-8 (mendukung teks universal) -->
+    <title>Beranda - UKM-O VOLIJE</title>
+    <!-- Judul halaman yang akan muncul di tab browser -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- HEADER KONSISTEN: Bagian atas website yang biasanya berisi logo dan menu navigasi -->
+    <header>
+        <!-- Wadah untuk Logo dan Nama Organisasi -->
+        <div>
+            <img src="img/logo/logo-volije.png" alt="Logo Volije" height="50" align="middle" />
+            <span>VOLIJE</span>
+        </div>
+        <!-- Navigasi Menu Halaman (Navigation Bar) -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil UKM-O Volije</a></li>
+                <li><a href="struktur.html">Struktur Keanggotaan</a></li>
+                <li><a href="prestasi.html">Prestasi</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Materi Latihan ▾</a>
+                    <div class="dropdown-content">
+                        <a href="teknik-voli.html">Teknik Dasar Voli</a>
+                        <a href="teknik-fisik.html">Teknik Dasar Fisik</a>
                     </div>
-                    <button class="home-carousel-arrow home-carousel-prev" type="button" aria-label="Foto sebelumnya">
-                        &#10094;
-                    </button>
-                    <button class="home-carousel-arrow home-carousel-next" type="button" aria-label="Foto berikutnya">
-                        &#10095;
-                    </button>
-                    <div class="home-carousel-dots" aria-label="Pilih foto">
-                        <button class="is-active" type="button" aria-label="Tampilkan foto 1" aria-current="true"></button>
-                        <button type="button" aria-label="Tampilkan foto 2"></button>
-                        <button type="button" aria-label="Tampilkan foto 3"></button>
-                    </div>
-                </div>
-            </section>
-
-            <section class="organization-overview" aria-labelledby="overview-title">
-                <div class="overview-heading">
-                    <p class="overview-eyebrow">TENTANG ORGANISASI</p>
-                    <h2 id="overview-title">UKM-O VOLIJE</h2>
-                </div>
-                <div class="overview-grid">
-                    <article class="overview-card overview-about">
-                        <span class="overview-label">INFORMASI SINGKAT</span>
-                        <p>
-                            UKM-O VOLIJE merupakan Unit Kegiatan Mahasiswa
-                            Olahraga bidang bola voli di Politeknik Negeri Jember.
-                            UKM ini menjadi wadah untuk mengembangkan kemampuan
-                            bermain voli, meningkatkan kebugaran fisik, serta
-                            membangun kerja sama dan sportivitas.
-                        </p>
-                        <p>
-                            Melalui latihan rutin, latih tanding, dan turnamen,
-                            anggota dapat meningkatkan keterampilan, meraih
-                            prestasi, mempererat kebersamaan, dan mengembangkan
-                            potensi di bidang olahraga.
-                        </p>
-                    </article>
-
-                    <div class="overview-section-heading">
-                        <p class="overview-eyebrow">VISI DAN MISI</p>
-                        <h3>UNIT KEGIATAN MAHASISWA (UKM) OLAHRAGA – VOLIJE</h3>
-                    </div>
-
-                    <article class="overview-card overview-vision">
-                        <span class="overview-label">VISI</span>
-                        <p>
-                            Menjadikan UKM Bola Voli sebagai wadah pengembangan
-                            minat dan bakat mahasiswa yang unggul, berprestasi,
-                            sportif, serta menjunjung tinggi solidaritas dan
-                            kekeluargaan, baik di lingkungan kampus maupun di
-                            luar kampus.
-                        </p>
-                    </article>
-
-                    <article class="overview-card overview-mission">
-                        <span class="overview-label">MISI</span>
-                        <ol class="overview-mission-list">
-                            <li>
-                                <h4>Mengembangkan Potensi Mahasiswa</h4>
-                                <p>
-                                    Menjadi wadah bagi mahasiswa untuk
-                                    mengembangkan minat, bakat, dan kemampuan
-                                    dalam bidang olahraga bola voli.
-                                </p>
-                            </li>
-                            <li>
-                                <h4>Meningkatkan Prestasi</h4>
-                                <p>
-                                    Meningkatkan kualitas dan kemampuan anggota
-                                    melalui latihan rutin, pembinaan, serta
-                                    mengikuti berbagai kompetisi dan turnamen
-                                    bola voli.
-                                </p>
-                            </li>
-                            <li>
-                                <h4>Membangun Solidaritas dan Kekeluargaan</h4>
-                                <p>
-                                    Menciptakan lingkungan organisasi yang
-                                    harmonis, solid, dan penuh rasa kekeluargaan
-                                    antaranggota tanpa membedakan latar belakang.
-                                </p>
-                            </li>
-                            <li>
-                                <h4>Menanamkan Nilai Sportivitas dan Disiplin</h4>
-                                <p>
-                                    Membentuk karakter anggota yang disiplin,
-                                    bertanggung jawab, sportif, serta mampu
-                                    bekerja sama dalam tim.
-                                </p>
-                            </li>
-                            <li>
-                                <h4>Memperluas Relasi dan Kerja Sama</h4>
-                                <p>
-                                    Menjalin hubungan baik dengan UKM olahraga
-                                    dari kampus lain maupun komunitas bola voli
-                                    untuk memperluas pengalaman dan jaringan.
-                                </p>
-                            </li>
-                            <li>
-                                <h4>Meningkatkan Eksistensi UKM</h4>
-                                <p>
-                                    Membawa nama baik kampus melalui kegiatan
-                                    olahraga, pertandingan persahabatan, dan
-                                    kompetisi bola voli di tingkat lokal maupun
-                                    nasional.
-                                </p>
-                            </li>
-                        </ol>
-                    </article>
-
-                    <article class="overview-card overview-objectives">
-                        <span class="overview-label">TUJUAN UKM BOLA VOLI</span>
-                        <ul class="overview-objectives-list">
-                            <li>
-                                Menjadi tempat berkumpulnya mahasiswa yang
-                                memiliki minat dan bakat dalam olahraga bola voli.
-                            </li>
-                            <li>
-                                Menciptakan atlet mahasiswa yang berkualitas dan
-                                berprestasi.
-                            </li>
-                            <li>
-                                Membentuk mahasiswa yang sehat secara jasmani
-                                dan memiliki mental yang kuat.
-                            </li>
-                            <li>
-                                Membangun organisasi yang aktif, inovatif, dan
-                                berkelanjutan.
-                            </li>
-                            <li>
-                                Menjadikan bola voli sebagai sarana mempererat
-                                persaudaraan antarmahasiswa.
-                            </li>
-                        </ul>
-                    </article>
-
-                    <aside class="overview-slogan">
-                        <span class="overview-label">SLOGAN UKM BOLA VOLI</span>
-                        <p>
-                            “Satu Tim, Satu Tujuan, Satu Semangat untuk Meraih
-                            Prestasi!”
-                        </p>
-                    </aside>
-                </div>
-            </section>
-        </main>
-
-        <footer class="site-footer">
-            <div class="footer-logos">
-                <img src="img/logo-volije.png" alt="Logo VOLIJE" />
-            </div>
-            <section class="footer-contact" aria-label="Kontak VOLIJE">
-                <h2>Contact Person:</h2>
-                <p class="footer-contact-link">
-                    <span class="footer-icon" aria-hidden="true">
-                        <img src="img/wa.png" alt="" />
-                    </span>
-                    <span>+62 812-5902-2815</span>
-                </p>
-                <a class="footer-contact-link" href="https://www.instagram.com/volije_?cplk=MXN0MmU2NnY3bWVkYg==">
-                    <span class="footer-icon footer-icon-instagram" aria-hidden="true"></span>
-                    <span>@volije_</span>
-                </a>
-            </section>
-            <p class="footer-note">
-                Jika ada pesan, kesan, kritik dan saran atau ada artikel yang kurang layak dipublikasikan. Silahkan hubungi saya melalui contact person.
+                </li>
+                <li>
+                    <a href="pendaftaran.html">Informasi Pendaftaran</a>
+                </li>
+            </ul>
+        </nav>
+        <hr />
+    </header>
+    <!-- MAIN KONTEN: Bagian isi utama dari halaman ini -->
+    <main>
+        <section class="home-hero" aria-labelledby="home-hero-title">
+            <p class="home-hero-eyebrow">SELAMAT DATANG</p>
+            <h1 id="home-hero-title">UKM-O VOLIJE</h1>
+            <p class="home-hero-description">
+                Momen latihan dan kebersamaan keluarga UKM-O VOLIJE.
             </p>
-        </footer>
-        <script>
-            const carousel = document.querySelector(".home-carousel");
-            const slides = Array.from(carousel.querySelectorAll(".home-slide"));
-            const dots = Array.from(carousel.querySelectorAll(".home-carousel-dots button"));
-            let activeSlide = 0;
 
-            function showSlide(index) {
-                activeSlide = (index + slides.length) % slides.length;
-                slides.forEach((slide, slideIndex) => {
-                    const isActive = slideIndex === activeSlide;
-                    slide.classList.toggle("is-active", isActive);
-                    slide.setAttribute("aria-hidden", String(!isActive));
-                    dots[slideIndex].classList.toggle("is-active", isActive);
-                    if (isActive) {
-                        dots[slideIndex].setAttribute("aria-current", "true");
-                    } else {
-                        dots[slideIndex].removeAttribute("aria-current");
-                    }
-                });
-            }
+            <div class="home-carousel" aria-label="Foto kegiatan UKM-O VOLIJE">
+                <div class="home-carousel-slides" role="button" tabindex="0" aria-label="Tampilkan foto berikutnya"
+                    aria-live="polite">
+                    <article class="home-slide is-active" aria-hidden="false">
+                        <img src="img/volia.jpeg" alt="Kegiatan UKM-O VOLIJE" />
+                        <div class="home-slide-caption">
+                            <p>POLITEKNIK NEGERI JEMBER</p>
+                            <h2>Kegiatan UKM-O VOLIJE</h2>
+                            <span>Berlatih, bertumbuh, dan berprestasi bersama.</span>
+                        </div>
+                    </article>
+                    <article class="home-slide" aria-hidden="true">
+                        <img src="img/volib.jpeg" alt="Kebersamaan anggota UKM-O VOLIJE" />
+                        <div class="home-slide-caption">
+                            <p>KEBERSAMAAN DI LAPANGAN</p>
+                            <h2>Satu Tim, Satu Semangat</h2>
+                            <span>Membangun kerja sama dan sportivitas.</span>
+                        </div>
+                    </article>
+                    <article class="home-slide" aria-hidden="true">
+                        <img src="img/volic.jpeg" alt="Dokumentasi kegiatan voli UKM-O VOLIJE" />
+                        <div class="home-slide-caption">
+                            <p>GALERI KEGIATAN</p>
+                            <h2>Terus Bergerak dan Berkembang</h2>
+                            <span>Menyalurkan minat dan mengembangkan potensi.</span>
+                        </div>
+                    </article>
+                </div>
+                <button class="home-carousel-arrow home-carousel-prev" type="button" aria-label="Foto sebelumnya">
+                    &#10094;
+                </button>
+                <button class="home-carousel-arrow home-carousel-next" type="button" aria-label="Foto berikutnya">
+                    &#10095;
+                </button>
+                <div class="home-carousel-dots" aria-label="Pilih foto">
+                    <button class="is-active" type="button" aria-label="Tampilkan foto 1" aria-current="true"></button>
+                    <button type="button" aria-label="Tampilkan foto 2"></button>
+                    <button type="button" aria-label="Tampilkan foto 3"></button>
+                </div>
+            </div>
+        </section>
 
-            carousel.classList.add("is-ready");
-            const slideArea = carousel.querySelector(".home-carousel-slides");
-            function advanceSlide() {
-                showSlide(activeSlide + 1);
-            }
+        <section class="organization-overview" aria-labelledby="overview-title">
+            <div class="overview-heading">
+                <p class="overview-eyebrow">TENTANG ORGANISASI</p>
+                <h2 id="overview-title">UKM-O VOLIJE</h2>
+            </div>
+            <div class="overview-grid">
+                <article class="overview-card overview-about">
+                    <span class="overview-label">INFORMASI SINGKAT</span>
+                    <p>
+                        UKM-O VOLIJE merupakan Unit Kegiatan Mahasiswa
+                        Olahraga bidang bola voli di Politeknik Negeri Jember.
+                        UKM ini menjadi wadah untuk mengembangkan kemampuan
+                        bermain voli, meningkatkan kebugaran fisik, serta
+                        membangun kerja sama dan sportivitas.
+                    </p>
+                    <p>
+                        Melalui latihan rutin, latih tanding, dan turnamen,
+                        anggota dapat meningkatkan keterampilan, meraih
+                        prestasi, mempererat kebersamaan, dan mengembangkan
+                        potensi di bidang olahraga.
+                    </p>
+                </article>
 
-            slideArea.addEventListener("click", advanceSlide);
-            slideArea.addEventListener("keydown", (event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                    event.preventDefault();
-                    advanceSlide();
+                <div class="overview-section-heading">
+                    <p class="overview-eyebrow">VISI DAN MISI</p>
+                    <h3>UNIT KEGIATAN MAHASISWA (UKM) OLAHRAGA – VOLIJE</h3>
+                </div>
+
+                <article class="overview-card overview-vision">
+                    <span class="overview-label">VISI</span>
+                    <p>
+                        Menjadikan UKM Bola Voli sebagai wadah pengembangan
+                        minat dan bakat mahasiswa yang unggul, berprestasi,
+                        sportif, serta menjunjung tinggi solidaritas dan
+                        kekeluargaan, baik di lingkungan kampus maupun di
+                        luar kampus.
+                    </p>
+                </article>
+
+                <article class="overview-card overview-mission">
+                    <span class="overview-label">MISI</span>
+                    <ol class="overview-mission-list">
+                        <li>
+                            <h4>Mengembangkan Potensi Mahasiswa</h4>
+                            <p>
+                                Menjadi wadah bagi mahasiswa untuk
+                                mengembangkan minat, bakat, dan kemampuan
+                                dalam bidang olahraga bola voli.
+                            </p>
+                        </li>
+                        <li>
+                            <h4>Meningkatkan Prestasi</h4>
+                            <p>
+                                Meningkatkan kualitas dan kemampuan anggota
+                                melalui latihan rutin, pembinaan, serta
+                                mengikuti berbagai kompetisi dan turnamen
+                                bola voli.
+                            </p>
+                        </li>
+                        <li>
+                            <h4>Membangun Solidaritas dan Kekeluargaan</h4>
+                            <p>
+                                Menciptakan lingkungan organisasi yang
+                                harmonis, solid, dan penuh rasa kekeluargaan
+                                antaranggota tanpa membedakan latar belakang.
+                            </p>
+                        </li>
+                        <li>
+                            <h4>Menanamkan Nilai Sportivitas dan Disiplin</h4>
+                            <p>
+                                Membentuk karakter anggota yang disiplin,
+                                bertanggung jawab, sportif, serta mampu
+                                bekerja sama dalam tim.
+                            </p>
+                        </li>
+                        <li>
+                            <h4>Memperluas Relasi dan Kerja Sama</h4>
+                            <p>
+                                Menjalin hubungan baik dengan UKM olahraga
+                                dari kampus lain maupun komunitas bola voli
+                                untuk memperluas pengalaman dan jaringan.
+                            </p>
+                        </li>
+                        <li>
+                            <h4>Meningkatkan Eksistensi UKM</h4>
+                            <p>
+                                Membawa nama baik kampus melalui kegiatan
+                                olahraga, pertandingan persahabatan, dan
+                                kompetisi bola voli di tingkat lokal maupun
+                                nasional.
+                            </p>
+                        </li>
+                    </ol>
+                </article>
+
+                <article class="overview-card overview-objectives">
+                    <span class="overview-label">TUJUAN UKM BOLA VOLI</span>
+                    <ul class="overview-objectives-list">
+                        <li>
+                            Menjadi tempat berkumpulnya mahasiswa yang
+                            memiliki minat dan bakat dalam olahraga bola voli.
+                        </li>
+                        <li>
+                            Menciptakan atlet mahasiswa yang berkualitas dan
+                            berprestasi.
+                        </li>
+                        <li>
+                            Membentuk mahasiswa yang sehat secara jasmani
+                            dan memiliki mental yang kuat.
+                        </li>
+                        <li>
+                            Membangun organisasi yang aktif, inovatif, dan
+                            berkelanjutan.
+                        </li>
+                        <li>
+                            Menjadikan bola voli sebagai sarana mempererat
+                            persaudaraan antarmahasiswa.
+                        </li>
+                    </ul>
+                </article>
+
+                <aside class="overview-slogan">
+                    <span class="overview-label">SLOGAN UKM-O VOLIJE</span>
+                    <p>
+                        “Satu Tim, Satu Tujuan, Satu Semangat untuk Meraih
+                        Prestasi!”
+                    </p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-logos">
+            <img src="img/logo/logo-volije.png" alt="Logo VOLIJE" />
+            <img src="img/logo/polije.png" alt="Logo POLIJE" />
+            <img src="img/logo/polije2.png" alt="Logo POLIJE2" />
+        </div>
+        <section class="footer-contact" aria-label="Kontak VOLIJE">
+            <h2>Contact Person:</h2>
+            <p class="footer-contact-link">
+                <span class="footer-icon footer-icon-whatsapp" aria-hidden="true">
+                    <img src="img/wa.png" alt="" />
+                </span>
+                <span>+62 812-5902-2815</span>
+            </p>
+            <a class="footer-contact-link" href="https://www.instagram.com/volije_?cplk=MXN0MmU2NnY3bWVkYg==">
+                <span class="footer-icon footer-icon-instagram" aria-hidden="true"></span>
+                <span>@volije_</span>
+            </a>
+            <a class="footer-contact-link" href="https://www.tiktok.com/@volipolije?is_from_webapp=1&sender_device=pc">
+                <span class="footer-icon footer-icon-tiktok" aria-hidden="true">
+                    <img src="img/logott.png" alt="" />
+                </span>
+                <span>VOLIJE</span>
+            </a>
+        </section>
+        <p class="footer-note">
+            Jika ada pesan, kesan, kritik dan saran atau ada artikel yang kurang layak dipublikasikan. Silahkan hubungi
+            saya melalui contact person.
+        </p>
+    </footer>
+    <script>
+        const carousel = document.querySelector(".home-carousel");
+        const slides = Array.from(carousel.querySelectorAll(".home-slide"));
+        const dots = Array.from(carousel.querySelectorAll(".home-carousel-dots button"));
+        let activeSlide = 0;
+
+        function showSlide(index) {
+            activeSlide = (index + slides.length) % slides.length;
+            slides.forEach((slide, slideIndex) => {
+                const isActive = slideIndex === activeSlide;
+                slide.classList.toggle("is-active", isActive);
+                slide.setAttribute("aria-hidden", String(!isActive));
+                dots[slideIndex].classList.toggle("is-active", isActive);
+                if (isActive) {
+                    dots[slideIndex].setAttribute("aria-current", "true");
+                } else {
+                    dots[slideIndex].removeAttribute("aria-current");
                 }
             });
-            carousel.querySelector(".home-carousel-prev").addEventListener("click", () => {
-                showSlide(activeSlide - 1);
+        }
+
+        carousel.classList.add("is-ready");
+        const slideArea = carousel.querySelector(".home-carousel-slides");
+        function advanceSlide() {
+            showSlide(activeSlide + 1);
+        }
+
+        slideArea.addEventListener("click", advanceSlide);
+        slideArea.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                advanceSlide();
+            }
+        });
+        carousel.querySelector(".home-carousel-prev").addEventListener("click", () => {
+            showSlide(activeSlide - 1);
+        });
+        carousel.querySelector(".home-carousel-next").addEventListener("click", () => {
+            showSlide(activeSlide + 1);
+        });
+        dots.forEach((dot, index) => {
+            dot.addEventListener("click", () => {
+                showSlide(index);
             });
-            carousel.querySelector(".home-carousel-next").addEventListener("click", () => {
-                showSlide(activeSlide + 1);
-            });
-            dots.forEach((dot, index) => {
-                dot.addEventListener("click", () => {
-                    showSlide(index);
-                });
-            });
-        </script>
-    </body>
+        });
+    </script>
+</body>
+
 </html>
