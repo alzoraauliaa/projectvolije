@@ -13,7 +13,7 @@
             <!-- Wadah untuk Logo dan Nama Organisasi -->
             <div>
                 <img
-                    src="img/logo-volije.png"
+                    src="img/logo/logo-volije.png"
                     alt="Logo Volije"
                     height="50"
                     align="middle"
@@ -185,6 +185,20 @@
             const modalDeskripsi = document.getElementById("modalDeskripsi");
             const btnKembali = document.getElementById("btnKembali");
 
+            const tutupModal = () => {
+                if (
+                    !modalMateri.classList.contains("aktif") ||
+                    modalMateri.classList.contains("is-closing")
+                ) {
+                    return;
+                }
+
+                modalMateri.classList.add("is-closing");
+                window.setTimeout(() => {
+                    modalMateri.classList.remove("aktif", "is-closing");
+                }, 220);
+            };
+
             daftarKartu.forEach((kartu) => {
                 kartu.addEventListener("click", () => {
                     const judul = kartu.querySelector("h3").textContent;
@@ -208,17 +222,18 @@
                     modalGambar.alt = gambar.getAttribute("alt");
                     modalDeskripsi.innerHTML = paragrafAsli.innerHTML.trim();
 
+                    modalMateri.classList.remove("is-closing");
                     modalMateri.classList.add("aktif");
                 });
             });
 
             btnKembali.addEventListener("click", () => {
-                modalMateri.classList.remove("aktif");
+                tutupModal();
             });
 
             modalMateri.addEventListener("click", (e) => {
                 if (e.target === modalMateri) {
-                    modalMateri.classList.remove("aktif");
+                    tutupModal();
                 }
             });
 
@@ -227,7 +242,7 @@
                     e.key === "Escape" &&
                     modalMateri.classList.contains("aktif")
                 ) {
-                    modalMateri.classList.remove("aktif");
+                    tutupModal();
                 }
             });
         </script>

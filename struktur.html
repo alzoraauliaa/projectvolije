@@ -13,7 +13,7 @@
             <!-- Wadah untuk Logo dan Nama Organisasi -->
             <div>
                 <img
-                    src="img/logo-volije.png"
+                    src="img/logo/logo-volije.png"
                     alt="Logo Volije"
                     height="50"
                     align="middle"
@@ -45,45 +45,85 @@
             <section class="structure-section">
                 <h2>Struktur Keanggotaan</h2>
                 <ul class="member-grid">
-                    <li class="member-card">
-                        <img src="img/squat.jpeg" alt="Foto anggota" />
+                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
+                        <img
+                            class="member-photo"
+                            src="img/coach/coach1.jpeg"
+                            alt="Foto Ade Dwi Darmawansyah"
+                            loading="lazy"
+                            decoding="async"
+                        />
                         <div class="member-biodata">
-                            <h3>Nama</h3>
-                            <p>Jurusan: ...</p>
-                            <p>Prodi: ...</p>
-                            <p>Jabatan: ...</p>
+                            <h3>Ade Dwi Darmawansyah</h3>
+                            <p><strong>Jurusan:</strong> -</p>
+                            <p><strong>Prodi:</strong> -</p>
+                            <p><strong>Line Up:</strong> -</p>
                         </div>
                     </li>
-                    <li class="member-card">
-                        <img src="img/squat.jpeg" alt="Foto anggota" />
+                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
+                        <img
+                            class="member-photo"
+                            src="img/coach/coach2.jpeg"
+                            alt="Foto Mohammad Azis"
+                            loading="lazy"
+                            decoding="async"
+                        />
                         <div class="member-biodata">
-                            <h3>Nama</h3>
-                            <p>Jurusan: ...</p>
-                            <p>Prodi: ...</p>
-                            <p>Jabatan: ...</p>
+                            <h3>Mohammad Azis</h3>
+                            <p><strong>Jurusan:</strong> -</p>
+                            <p><strong>Prodi:</strong> -</p>
+                            <p><strong>Line Up:</strong> -</p>
                         </div>
                     </li>
-                    <li class="member-card">
-                        <img src="img/squat.jpeg" alt="Foto anggota" />
+                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
+                        <img
+                            class="member-photo"
+                            src="img/coach/coach3.jpeg"
+                            alt="Foto Nama"
+                            loading="lazy"
+                            decoding="async"
+                        />
                         <div class="member-biodata">
-                            <h3>Nama</h3>
-                            <p>Jurusan: ...</p>
-                            <p>Prodi: ...</p>
-                            <p>Jabatan: ...</p>
+                            <h3>Iwan Setiadi</h3>
+                            <p><strong>Jurusan:</strong> -</p>
+                            <p><strong>Prodi:</strong> -</p>
+                            <p><strong>Line Up:</strong> -</p>
                         </div>
                     </li>
-                    <li class="member-card">
-                        <img src="img/squat.jpeg" alt="Foto anggota" />
+                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
+                        <img
+                            class="member-photo"
+                            src="img/coach/coach4.jpeg"
+                            alt="Foto Nama"
+                            loading="lazy"
+                            decoding="async"
+                        />
                         <div class="member-biodata">
-                            <h3>Nama</h3>
-                            <p>Jurusan: ...</p>
-                            <p>Prodi: ...</p>
-                            <p>Jabatan: ...</p>
+                            <h3>Wildan Alfikri</h3>
+                            <p><strong>Jurusan:</strong> -</p>
+                            <p><strong>Prodi:</strong> -</p>
+                            <p><strong>Line Up:</strong> -</p>
                         </div>
                     </li>
                 </ul>
             </section>
         </main>
+        <dialog class="member-modal" aria-labelledby="member-modal-name">
+            <div class="member-modal-content">
+                <button
+                    class="member-modal-close"
+                    type="button"
+                    aria-label="Tutup detail anggota"
+                >
+                    &times;
+                </button>
+                <img class="member-modal-photo" src="" alt="" />
+                <div class="member-modal-biodata">
+                    <h2 id="member-modal-name"></h2>
+                    <div class="member-modal-details"></div>
+                </div>
+            </div>
+        </dialog>
         <footer class="site-footer">
             <div class="footer-logos">
                 <img src="img/logo/logo-volije.png" alt="Logo VOLIJE" />
@@ -121,5 +161,72 @@
                 contact person.
             </p>
         </footer>
+        <script>
+            const memberModal = document.querySelector(".member-modal");
+            const memberModalPhoto = memberModal.querySelector(".member-modal-photo");
+            const memberModalName = memberModal.querySelector("#member-modal-name");
+            const memberModalDetails = memberModal.querySelector(
+                ".member-modal-details",
+            );
+            const memberModalClose = memberModal.querySelector(
+                ".member-modal-close",
+            );
+
+            document.querySelectorAll(".member-card").forEach((card) => {
+                const openMemberModal = () => {
+                    memberModal.classList.remove("is-closing");
+                    const photo = card.querySelector(".member-photo");
+                    const biodata = card.querySelector(".member-biodata");
+                    const name = biodata.querySelector("h3");
+
+                    memberModalPhoto.src = photo.currentSrc || photo.src;
+                    memberModalPhoto.alt = photo.alt;
+                    memberModalName.textContent = name.textContent;
+                    memberModalDetails.innerHTML =
+                        biodata.querySelectorAll("p").length
+                            ? Array.from(biodata.querySelectorAll("p"))
+                                  .map((item) => item.outerHTML)
+                                  .join("")
+                            : "";
+
+                    memberModal.showModal();
+                };
+
+                card.addEventListener("click", openMemberModal);
+                card.addEventListener("keydown", (event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        openMemberModal();
+                    }
+                });
+            });
+
+            const closeMemberModal = () => {
+                if (!memberModal.open || memberModal.classList.contains("is-closing")) {
+                    return;
+                }
+
+                memberModal.classList.add("is-closing");
+                window.setTimeout(() => {
+                    memberModal.close();
+                    memberModal.classList.remove("is-closing");
+                }, 220);
+            };
+
+            memberModalClose.addEventListener("click", () => {
+                closeMemberModal();
+            });
+
+            memberModal.addEventListener("click", (event) => {
+                if (event.target === memberModal) {
+                    closeMemberModal();
+                }
+            });
+
+            memberModal.addEventListener("cancel", (event) => {
+                event.preventDefault();
+                closeMemberModal();
+            });
+        </script>
     </body>
 </html>

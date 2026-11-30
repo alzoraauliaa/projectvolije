@@ -607,29 +607,186 @@ main li {
     display: flex;
     align-items: center;
     gap: 24px;
-    min-height: 180px;
+    min-height: 230px;
     padding: 24px 30px;
     border-radius: 22px;
-    background-color: #dedede;
+    border: 2px solid #dfe5ec;
+    background-color: #f7f9fc;
+    box-shadow: 0 8px 20px rgba(11, 31, 58, 0.08);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+    cursor: pointer;
 }
 
-.member-card > img {
-    flex: 0 0 104px;
-    width: 104px;
-    height: 104px;
+.member-card:hover,
+.member-card:focus-visible {
+    transform: translateY(-6px);
+    border-color: #b7c5d6;
+    box-shadow: 0 14px 28px rgba(11, 31, 58, 0.14);
+    outline: none;
+}
+
+.member-photo {
+    flex: 0 0 128px;
+    width: 128px;
+    height: 180px;
     border: 4px solid #ffffff;
-    border-radius: 50%;
+    border-radius: 18px;
     object-fit: cover;
+    object-position: 50% 20%;
+    box-shadow: 0 5px 14px rgba(11, 31, 58, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.member-card:hover .member-photo {
+    transform: scale(1.025);
+    box-shadow: 0 8px 18px rgba(11, 31, 58, 0.18);
+}
+
+.member-biodata {
+    width: 100%;
 }
 
 .member-biodata h3 {
-    margin: 0 0 10px;
-    font-size: 20px;
+    margin: 0 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d8dde5;
+    font-size: 22px;
     color: #0b1f3a;
 }
 
 .member-biodata p {
-    margin: 4px 0;
+    margin: 8px 0;
+    color: #4a5568;
+}
+
+.member-biodata strong {
+    display: inline-block;
+    min-width: 152px;
+    color: #202a38;
+}
+
+.member-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(760px, calc(100% - 32px));
+    max-height: calc(100vh - 32px);
+    padding: 0;
+    border: none;
+    border-radius: 24px;
+    background: #ffffff;
+    box-shadow: 0 24px 70px rgba(11, 31, 58, 0.28);
+    color: #333333;
+    overflow: visible;
+}
+
+.member-modal[open] {
+    animation: member-modal-in 0.24s ease-out;
+}
+
+.member-modal.is-closing {
+    pointer-events: none;
+    animation: member-modal-out 0.22s ease-in forwards;
+}
+
+.member-modal::backdrop {
+    background: rgba(7, 18, 35, 0.72);
+    backdrop-filter: blur(5px);
+}
+
+.member-modal[open]::backdrop {
+    animation: member-backdrop-in 0.24s ease-out;
+}
+
+.member-modal.is-closing::backdrop {
+    animation: member-backdrop-out 0.22s ease-in forwards;
+}
+
+.member-modal-content {
+    position: relative;
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 28px;
+    align-items: center;
+    padding: 28px;
+}
+
+.member-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 1;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #edf2f7;
+    color: #0b1f3a;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.member-modal-close:hover,
+.member-modal-close:focus-visible {
+    transform: rotate(8deg);
+    background: #dfe6ef;
+}
+
+.member-modal-photo {
+    width: 280px;
+    height: 380px;
+    border-radius: 18px;
+    object-fit: cover;
+    object-position: 50% 20%;
+    background: #edf2f7;
+}
+
+.member-modal-biodata h2 {
+    margin: 0 28px 18px 0;
+    color: #0b1f3a;
+}
+
+.member-modal-details p {
+    margin: 10px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e6eaef;
+}
+
+@keyframes member-modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes member-modal-out {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(14px) scale(0.97);
+    }
+}
+
+@keyframes member-backdrop-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes member-backdrop-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
 }
 
 /* --- HALAMAN PENDAFTARAN --- */
@@ -753,14 +910,18 @@ main li {
 @media (max-width: 480px) {
     .member-card {
         gap: 18px;
-        min-height: 150px;
+        min-height: 190px;
         padding: 20px;
     }
 
-    .member-card > img {
-        flex-basis: 80px;
-        width: 80px;
-        height: 80px;
+    .member-photo {
+        flex-basis: 104px;
+        width: 104px;
+        height: 150px;
+    }
+
+    .member-biodata strong {
+        min-width: 132px;
     }
 
     .profile-layout,
@@ -771,6 +932,19 @@ main li {
 
     .profile-gallery {
         gap: 14px;
+    }
+
+    .member-modal-content {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        max-height: calc(100vh - 32px);
+        padding: 20px;
+        overflow-y: auto;
+    }
+
+    .member-modal-photo {
+        width: 100%;
+        height: 300px;
     }
 }
 
@@ -1059,7 +1233,9 @@ main.halaman-materi ul li p {
     display: none;
     position: fixed;
     inset: 0;
-    background-color: rgba(255, 255, 255, 0.55);
+    background-color: rgba(7, 18, 35, 0.72);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
     z-index: 1000;
     justify-content: center;
     align-items: center;
@@ -1068,6 +1244,12 @@ main.halaman-materi ul li p {
 
 .modal-overlay.aktif {
     display: flex;
+    animation: materi-backdrop-in 0.24s ease-out;
+}
+
+.modal-overlay.is-closing {
+    pointer-events: none;
+    animation: materi-backdrop-out 0.22s ease-in forwards;
 }
 
 .modal-box {
@@ -1078,17 +1260,43 @@ main.halaman-materi ul li p {
     max-width: 780px;
     padding: 24px 36px 22px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-    animation: munculPopUp 0.2s ease-out;
+    animation: materi-modal-in 0.24s ease-out;
 }
 
-@keyframes munculPopUp {
+.modal-overlay.is-closing .modal-box {
+    animation: member-modal-out 0.22s ease-in forwards;
+}
+
+@keyframes materi-backdrop-in {
     from {
         opacity: 0;
-        transform: scale(0.95);
+        backdrop-filter: blur(0);
     }
     to {
         opacity: 1;
-        transform: scale(1);
+        backdrop-filter: blur(5px);
+    }
+}
+
+@keyframes materi-backdrop-out {
+    from {
+        opacity: 1;
+        backdrop-filter: blur(5px);
+    }
+    to {
+        opacity: 0;
+        backdrop-filter: blur(0);
+    }
+}
+
+@keyframes materi-modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
     }
 }
 
