@@ -1,89 +1,275 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <head>
     <meta charset="UTF-8">
-    <!-- Judul halaman yang muncul di tab browser -->
-    <title>Pendaftaran - UKM-O VOLIJE</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informasi pendaftaran anggota UKM-O VOLIJE, panduan rekrutmen, jadwal latihan, dan contact person.">
+    <title>Informasi Pendaftaran - UKM-O VOLIJE</title>
+    <link rel="stylesheet" href="style.css?v=registration-2">
 </head>
-<body>
-
-    <header>
-            <!-- Wadah untuk Logo dan Nama Organisasi -->
-            <div>
-                <img
-                    src="img/logo/logo-volije.png"
-                    alt="Logo Volije"
-                    height="50"
-                    align="middle"
-                />
-                <span>VOLIJE</span>
-            </div>
-            <!-- Navigasi Menu Halaman (Navigation Bar) -->
-            <nav>
-                <ul>
-                    <li><a href="index.html">Beranda</a></li>
-                    <li><a href="profil.html">Profil UKM-O Volije</a></li>
-                    <li><a href="struktur.html">Struktur Keanggotaan</a></li>
-                    <li><a href="prestasi.html">Prestasi</a></li>
-                    <li class="dropdown">
-                        <a href="#" class="dropbtn">Materi Latihan ▾</a>
-                        <div class="dropdown-content">
-                            <a href="teknik-voli.html">Teknik Dasar Voli</a>
-                            <a href="teknik-fisik.html">Teknik Dasar Fisik</a>
-                        </div>
-                    </li>
-                    <li>
-                        <a href="pendaftaran.html">Informasi Pendaftaran</a>
-                    </li>
-                </ul>
+<body class="registration-page">
+    <header class="modern-header">
+        <div class="modern-header-inner">
+            <a class="modern-brand" href="index.html" aria-label="Beranda UKM-O VOLIJE">
+                <img src="img/logo/logo-volije.png" alt="Logo VOLIJE">
+                <div><strong>VOLIJE</strong><span>UKM-O POLIJE</span></div>
+            </a>
+            <button class="modern-menu-button" type="button" aria-expanded="false" aria-controls="modern-navigation" aria-label="Buka menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="modern-navigation" id="modern-navigation" aria-label="Navigasi utama">
+                <a href="index.html">Beranda</a>
+                <a href="profil.html">Profil UKM-O Volije</a>
+                <a href="struktur.html">Struktur Keanggotaan</a>
+                <a href="prestasi.html">Prestasi</a>
+                <a href="teknik-voli.html">Materi Latihan</a>
+                <a class="modern-nav-cta is-active" href="pendaftaran.html" aria-current="page">Informasi Pendaftaran</a>
             </nav>
-            <hr />
-        </header>
-    <!-- Main: Area konten utama halaman -->
-    <main class="registration-layout">
-        <div class="registration-content">
-            <h2>Panduan Pendaftaran UKM</h2>
-            <ol>
-                <li>Hubungi contact person (CP) atau cek poster di media sosial resmi kami.</li>
-                <li>Pindai QR code yang tersedia untuk bergabung ke grup utama UKM Olahraga POLIJE.</li>
-                <li>Isi formulir di Google Form dan pilih "Divisi Voli".</li>
-                <li>Masuk ke grup WhatsApp divisi melalui tautan (link) yang muncul setelah Anda mengirim formulir.</li>
-                <li>Ikuti diklat resmi sebagai tahapan akhir untuk sah menjadi anggota.</li>
-            </ol>
         </div>
-        <img class="registration-logo" src="img/logo/logo-volije.png" alt="Logo VOLIJE" />
-    </main>
-    <footer class="site-footer">
-        <div class="footer-logos">
-            <img src="img/logo/logo-volije.png" alt="Logo VOLIJE" />
-            <img src="img/logo/polije.png" alt="Logo POLIJE" />
-            <img src="img/logo/polije2.png" alt="Logo POLIJE2" />
-        </div>
-        <section class="footer-contact" aria-label="Kontak VOLIJE">
-            <h2>Contact Person:</h2>
-            <a class="footer-contact-link" href="https://wa.me/6281259022815" target="_blank" rel="noopener noreferrer">
-                <span class="footer-icon footer-icon-whatsapp" aria-hidden="true">
-                    <img src="img/wa.png" alt="" />
-                </span>
-                <span>+62 812-5902-2815</span>
-            </a>
-            <a class="footer-contact-link" href="https://www.instagram.com/volije_?cplk=MXN0MmU2NnY3bWVkYg==">
-                <span class="footer-icon footer-icon-instagram" aria-hidden="true"></span>
-                <span>@volije_</span>
-            </a>
-            <a class="footer-contact-link" href="https://www.tiktok.com/@volipolije?is_from_webapp=1&sender_device=pc">
-                <span class="footer-icon footer-icon-tiktok" aria-hidden="true">
-                    <img src="img/logott.png" alt="" />
-                </span>
-                <span>VOLIJE</span>
-            </a>
+    </header>
+
+    <main>
+        <section class="registration-hero" aria-labelledby="registration-title">
+            <div class="registration-hero-orbit" aria-hidden="true"></div>
+            <div class="registration-hero-glow" aria-hidden="true"></div>
+            <div class="registration-container registration-hero-inner">
+                <nav class="registration-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Beranda</a><span aria-hidden="true">/</span>
+                    <span aria-current="page">Informasi Pendaftaran</span>
+                </nav>
+                <div class="registration-hero-grid">
+                    <div class="registration-hero-copy">
+                        <p class="registration-eyebrow"><span aria-hidden="true">●</span> OPEN RECRUITMENT • UKM OLAHRAGA POLIJE</p>
+                        <h1 id="registration-title">Bergabung Bersama Skuad <span>UKM-O VOLIJE</span></h1>
+                        <p>Wujudkan potensi terbaikmu di cabang olahraga bola voli. Terbuka bagi mahasiswa Politeknik Negeri Jember yang siap berlatih, bertumbuh, dan berprestasi bersama.</p>
+                        <div class="registration-hero-actions">
+                            <a class="registration-button registration-button-primary" href="#panduan">Lihat Panduan Pendaftaran <span aria-hidden="true">↓</span></a>
+                            <a class="registration-button registration-button-secondary" href="https://wa.me/6281259022815?text=Halo%20Admin%20UKM-O%20VOLIJE,%20saya%20ingin%20bertanya%20seputar%20pendaftaran%20anggota%20baru." target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☎</span> Tanya Contact Person</a>
+                        </div>
+                    </div>
+                    <aside class="registration-identity-card" aria-label="Identitas Politeknik Negeri Jember">
+                        <div class="registration-polije-logo">
+                            <img src="img/logo/logo-volije.png" alt="Logo Politeknik Negeri Jember">
+                        </div>
+                        <!-- <strong>VOLIJE</strong> -->
+                        <span>Unit Kegiatan Mahasiswa Olahraga</span>
+                        <div class="registration-identity-divider"></div>
+                        <b>UKM-O VOLIJE</b>
+                        <small>Divisi Bola Voli Putra &amp; Putri</small>
+                    </aside>
+                </div>
+            </div>
         </section>
-        <p class="footer-note">
-            Jika ada pesan, kesan, kritik dan saran atau ada artikel yang kurang layak dipublikasikan. Silahkan hubungi saya melalui contact person.
-        </p>
+
+        <div class="registration-main">
+            <section class="registration-container registration-section" id="panduan" aria-labelledby="registration-guide-title">
+                <div class="registration-section-heading">
+                    <span class="registration-kicker">ALUR REKRUTMEN</span>
+                    <h2 id="registration-guide-title">Panduan Pendaftaran UKM</h2>
+                    <p>Ikuti lima tahapan berikut untuk bergabung menjadi bagian dari keluarga besar UKM-O VOLIJE.</p>
+                </div>
+
+                <div class="registration-steps">
+                    <article class="registration-step-card">
+                        <div class="registration-step-top"><span class="registration-step-number">01</span><span class="registration-step-icon" aria-hidden="true">☎</span></div>
+                        <h3>Hubungi CP atau Cek Poster Resmi</h3>
+                        <p>Hubungi contact person (CP) atau pantau poster pengumuman rekrutmen di media sosial resmi VOLIJE untuk mendapatkan informasi pendaftaran.</p>
+                        <div class="registration-step-links">
+                            <a href="https://wa.me/6281259022815?text=Permisi%20kak%20UKM-O%20,%20saya%20ingin%20menanyakan%20info%20pendaftaran." target="_blank" rel="noopener noreferrer">Chat WhatsApp CP</a>
+                            <a href="https://instagram.com/volije_" target="_blank" rel="noopener noreferrer">@volije_</a>
+                        </div>
+                    </article>
+
+                    <article class="registration-step-card">
+                        <div class="registration-step-top"><span class="registration-step-number">02</span><span class="registration-step-icon" aria-hidden="true">▦</span></div>
+                        <h3>Pindai QR Code Grup Utama</h3>
+                        <p>Pindai QR Code yang dibagikan pada poster atau stan pendaftaran untuk bergabung ke grup informasi utama UKM Olahraga POLIJE.</p>
+                        <div class="registration-step-links">
+                            <button type="button" class="registration-text-button" data-open-registration-info>Lihat info QR / grup <span aria-hidden="true">→</span></button>
+                        </div>
+                    </article>
+
+                    <article class="registration-step-card">
+                        <div class="registration-step-top"><span class="registration-step-number">03</span><span class="registration-step-icon" aria-hidden="true">▤</span></div>
+                        <h3>Isi Formulir &amp; Pilih “Divisi Voli”</h3>
+                        <p>Lengkapi biodata melalui Google Form yang dibagikan di grup utama, lalu pastikan memilih “Divisi Voli” pada pilihan cabang olahraga.</p>
+                        <div class="registration-step-note"><span aria-hidden="true">i</span> Siapkan NIM dan program studi aktif.</div>
+                    </article>
+
+                    <article class="registration-step-card">
+                        <div class="registration-step-top"><span class="registration-step-number">04</span><span class="registration-step-icon" aria-hidden="true">◎</span></div>
+                        <h3>Masuk Grup WhatsApp Divisi</h3>
+                        <p>Setelah mengirim formulir, buka tautan grup WhatsApp khusus Divisi Voli pada layar konfirmasi untuk memperoleh informasi latihan perdana.</p>
+                        <div class="registration-step-note registration-step-note-success"><span aria-hidden="true">✓</span> Simpan tautan grup setelah formulir dikirim.</div>
+                    </article>
+
+                    <article class="registration-step-card registration-step-final">
+                        <div class="registration-step-top"><span class="registration-step-number">05</span><span class="registration-step-icon" aria-hidden="true">✦</span></div>
+                        <span class="registration-step-label">TAHAPAN PENGUKUHAN</span>
+                        <h3>Ikuti Diklat Resmi UKM-O VOLIJE</h3>
+                        <p>Ikuti rangkaian Pendidikan dan Latihan (Diklat) resmi sebagai tahapan akhir pembekalan organisasi, kepemimpinan, dan kebersamaan untuk menjadi anggota penuh UKM-O VOLIJE.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="registration-container registration-info-grid" aria-label="Persyaratan, jadwal latihan, dan narahubung">
+                <article class="registration-info-card">
+                    <span class="registration-kicker">KRITERIA PESERTA</span>
+                    <h2>Persyaratan Pendaftaran</h2>
+                    <p class="registration-info-intro">Pastikan kamu memenuhi kriteria dasar berikut sebelum mendaftarkan diri sebagai calon anggota:</p>
+                    <ul class="registration-criteria">
+                        <li><span aria-hidden="true">✓</span><div><strong>Mahasiswa aktif Politeknik Negeri Jember</strong><p>Terbuka bagi mahasiswa aktif dari seluruh jurusan dan program studi di Polije.</p></div></li>
+                        <li><span aria-hidden="true">✓</span><div><strong>Memiliki minat dan semangat berlatih</strong><p>Pemula maupun yang sudah berpengalaman bertanding dipersilakan bergabung.</p></div></li>
+                        <li><span aria-hidden="true">✓</span><div><strong>Berkomitmen dan menjunjung sportivitas</strong><p>Bersedia mengikuti jadwal latihan, menjaga kekompakan, dan menaati aturan organisasi.</p></div></li>
+                    </ul>
+                </article>
+
+                <article class="registration-info-card registration-schedule-card">
+                    <span class="registration-kicker registration-kicker-gold">JADWAL &amp; KONTAK</span>
+                    <h2>Jadwal Latihan &amp; Narahubung</h2>
+                    <p class="registration-info-intro">Kamu juga dapat datang langsung melihat sesi latihan rutin di lapangan kampus:</p>
+                    <div class="registration-schedule-list">
+                        <div><span class="registration-schedule-icon" aria-hidden="true">◷</span><p><strong>Selasa &amp; Kamis: 16.00–18.30 WIB</strong><strong>Sabtu: 08.00–11.00 WIB</strong></p></div>
+                        <div><span class="registration-schedule-icon registration-schedule-icon-gold" aria-hidden="true">⌖</span><p><strong>GOR Perjuangan 45 Politeknik Negeri Jember</strong><small>Jl. Mastrip PO Box 164, Sumbersari, Jember</small></p></div>
+                    </div>
+                    <div class="registration-contact-box">
+                        <div><span>CONTACT PERSON PENDAFTARAN</span><strong>+62 812-5902-2815</strong></div>
+                        <a href="https://wa.me/6281259022815?text=Halo%20Admin%20UKM-O%20VOLIJE,%20saya%20ingin%20mendaftar%20menjadi%20anggota%20baru." target="_blank" rel="noopener noreferrer">Hubungi via WhatsApp <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </section>
+
+            <section class="registration-container registration-faq-section" aria-labelledby="registration-faq-title">
+                <div class="registration-section-heading">
+                    <span class="registration-kicker">PUSAT BANTUAN</span>
+                    <h2 id="registration-faq-title">Pertanyaan Umum (FAQ)</h2>
+                    <p>Klik pertanyaan untuk membaca jawaban seputar pendaftaran UKM-O VOLIJE.</p>
+                </div>
+                <div class="registration-faq-list">
+                    <details class="registration-faq-item">
+                        <summary>Apakah mahasiswa pemula boleh mendaftar?<span aria-hidden="true">+</span></summary>
+                        <p>Tentu saja. UKM-O VOLIJE terbuka bagi semua tingkat kemampuan. Anggota baru dapat belajar teknik dasar bola voli dan mengikuti program pembinaan yang dibimbing pelatih.</p>
+                    </details>
+                    <details class="registration-faq-item">
+                        <summary>Kapan pendaftaran anggota baru dibuka?<span aria-hidden="true">+</span></summary>
+                        <p>Pendaftaran resmi biasanya dibuka pada awal tahun akademik baru, seperti masa PKKMB atau Expo UKM Polije. Untuk informasi terkini, hubungi contact person atau pantau media sosial resmi VOLIJE.</p>
+                    </details>
+                    <details class="registration-faq-item">
+                        <summary>Perlengkapan apa yang perlu dibawa saat latihan perdana?<span aria-hidden="true">+</span></summary>
+                        <p>Kenakan pakaian olahraga dan sepatu olahraga, serta bawa air minum pribadi. Jika memiliki, kamu dapat membawa perlengkapan olahraga pribadi lainnya.</p>
+                    </details>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <dialog class="registration-info-dialog" aria-labelledby="registration-dialog-title">
+        <div class="registration-dialog-content">
+            <div class="registration-dialog-heading">
+                <span class="registration-dialog-kicker">INFORMASI GRUP UTAMA</span>
+                <button type="button" class="registration-dialog-close" aria-label="Tutup informasi">&times;</button>
+            </div>
+            <div class="registration-dialog-body">
+                <img src="img/logo/polije.png" alt="Logo Politeknik Negeri Jember">
+                <div>
+                    <h2 id="registration-dialog-title">QR Code Pendaftaran</h2>
+                    <p>QR Code grup utama dibagikan melalui poster atau stan pendaftaran resmi. Jika belum menerima QR Code atau tautan grup, silakan minta bantuan contact person.</p>
+                    <a href="https://wa.me/6281259022815?text=Permisi%20kak,%20saya%20ingin%20meminta%20informasi%20QR%20atau%20tautan%20grup%20pendaftaran%20UKM-O%20Volije." target="_blank" rel="noopener noreferrer">Minta info grup via WhatsApp <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="volije-footer">
+        <section class="footer-partner-zone" aria-label="Official partnership dan sponsorship">
+            <p class="partner-label">Official Partnership &amp; Sponsorship</p>
+            <div class="marquee-wrapper"><div class="marquee-track">
+                <div class="marquee-set">
+                    <div class="partner-item"><img src="img/logo/logo-volije.png" alt="Logo UKM-O VOLIJE"></div>
+                    <div class="partner-item"><img src="img/logo/polije.png" alt="Logo Politeknik Negeri Jember"></div>
+                    <div class="partner-item"><img src="img/logo/polije2.png" alt="Logo POLIJE"></div>
+                </div>
+                <div class="marquee-set" aria-hidden="true">
+                    <div class="partner-item"><img src="img/logo/logo-volije.png" alt=""></div>
+                    <div class="partner-item"><img src="img/logo/polije.png" alt=""></div>
+                    <div class="partner-item"><img src="img/logo/polije2.png" alt=""></div>
+                </div>
+                <div class="marquee-set" aria-hidden="true">
+                    <div class="partner-item"><img src="img/logo/logo-volije.png" alt=""></div>
+                    <div class="partner-item"><img src="img/logo/polije.png" alt=""></div>
+                    <div class="partner-item"><img src="img/logo/polije2.png" alt=""></div>
+                </div>
+            </div></div>
+        </section>
+        <div class="footer-main">
+            <div class="footer-col">
+                <div class="footer-logos">
+                    <img src="img/logo/logo-volije.png" alt="Logo UKM-O VOLIJE">
+                    <img src="img/logo/polije.png" alt="Logo Politeknik Negeri Jember">
+                    <img src="img/logo/polije2.png" alt="Logo POLIJE">
+                </div>
+                <h2 class="footer-org-name">UKM-O VOLIJE</h2>
+                <p class="footer-address">Unit Kegiatan Mahasiswa Olahraga Bola Voli<br>Politeknik Negeri Jember<br>Jl. Mastrip PO Box 164, Jember, Jawa Timur</p>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Navigasi</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Beranda</a></li><li><a href="profil.html">Profil UKM-O Volije</a></li>
+                    <li><a href="struktur.html">Struktur Keanggotaan</a></li><li><a href="prestasi.html">Prestasi</a></li>
+                    <li><a href="teknik-voli.html">Materi Latihan</a></li><li><a href="pendaftaran.html">Informasi Pendaftaran</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Contact Person</h3>
+                <ul class="footer-contact">
+                    <li><a href="https://wa.me/6281259022815" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">☎</span><span>+62 812-5902-2815</span></a></li>
+                    <li><a href="https://instagram.com/volije_" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">◎</span><span>@volije_</span></a></li>
+                    <li><a href="https://tiktok.com/@volije" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">♪</span><span>VOLIJE</span></a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Layanan &amp; Masukan</h3>
+                <p class="footer-feedback-text">Sampaikan pesan, kritik, atau saran melalui contact person UKM-O VOLIJE.</p>
+                <a class="footer-cta-btn" href="https://wa.me/6281259022815" target="_blank" rel="noopener noreferrer">Kirim Pesan Sekarang &rarr;</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <strong>UKM-O VOLIJE</strong> Politeknik Negeri Jember.</p>
+            <p class="footer-tagline">Satu Tim, Satu Tujuan, Satu Semangat untuk Meraih Prestasi!</p>
+        </div>
     </footer>
 
+    <script>
+        const menuButton = document.querySelector(".modern-menu-button");
+        const navigation = document.querySelector(".modern-navigation");
+        menuButton.addEventListener("click", () => {
+            const isOpen = navigation.classList.toggle("is-open");
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        const registrationDialog = document.querySelector(".registration-info-dialog");
+        const closeRegistrationDialog = () => {
+            if (!registrationDialog.open || registrationDialog.classList.contains("is-closing")) return;
+            registrationDialog.classList.add("is-closing");
+            const delay = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 200;
+            window.setTimeout(() => {
+                registrationDialog.close();
+                registrationDialog.classList.remove("is-closing");
+            }, delay);
+        };
+
+        document.querySelector("[data-open-registration-info]").addEventListener("click", () => {
+            registrationDialog.classList.remove("is-closing");
+            registrationDialog.showModal();
+        });
+        registrationDialog.querySelector(".registration-dialog-close").addEventListener("click", closeRegistrationDialog);
+        registrationDialog.addEventListener("click", (event) => {
+            if (event.target === registrationDialog) closeRegistrationDialog();
+        });
+        registrationDialog.addEventListener("cancel", (event) => {
+            event.preventDefault();
+            closeRegistrationDialog();
+        });
+    </script>
 </body>
 </html>

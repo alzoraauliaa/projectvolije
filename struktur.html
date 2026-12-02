@@ -1,397 +1,361 @@
 <!doctype html>
 <html lang="id">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <head>
-        <meta charset="UTF-8" />
-        <!-- Judul spesifik untuk halaman Struktur Keanggotaan -->
-        <title>Struktur Keanggotaan - UKM-O VOLIJE</title>
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <!-- Header: Area bagian atas dokumen (Identitas & Navigasi) -->
-        <header>
-            <!-- Wadah untuk Logo dan Nama Organisasi -->
-            <div>
-                <img
-                    src="img/logo/logo-volije.png"
-                    alt="Logo Volije"
-                    height="50"
-                    align="middle"
-                />
-                <span>VOLIJE</span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Struktur keanggotaan, pembina, pelatih, serta skuad putra dan putri UKM-O VOLIJE Politeknik Negeri Jember.">
+    <title>Struktur Keanggotaan - UKM-O VOLIJE</title>
+    <link rel="stylesheet" href="style.css?v=structure-redesign-4">
+</head>
+<body class="structure-page">
+    <header class="modern-header">
+        <div class="modern-header-inner">
+            <a class="modern-brand" href="index.html" aria-label="Beranda UKM-O VOLIJE">
+                <img src="img/logo/logo-volije.png" alt="Logo VOLIJE">
+                <div>
+                    <strong>VOLIJE</strong>
+                    <span>UKM-O POLIJE</span>
+                </div>
+            </a>
+            <button class="modern-menu-button" type="button" aria-expanded="false" aria-controls="modern-navigation" aria-label="Buka menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="modern-navigation" id="modern-navigation" aria-label="Navigasi utama">
+                <a href="index.html">Beranda</a>
+                <a href="profil.html">Profil UKM-O Volije</a>
+                <a class="is-active" href="struktur.html" aria-current="page">Struktur Keanggotaan</a>
+                <a href="prestasi.html">Prestasi</a>
+                <a href="teknik-voli.html">Materi Latihan</a>
+                <a class="modern-nav-cta" href="pendaftaran.html">Informasi Pendaftaran</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="structure-hero" aria-labelledby="structure-title">
+            <div class="structure-hero-glow structure-hero-glow-one"></div>
+            <div class="structure-hero-glow structure-hero-glow-two"></div>
+            <div class="structure-container structure-hero-inner">
+                <nav class="structure-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Beranda</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Struktur Keanggotaan</span>
+                </nav>
+                <div class="structure-hero-content">
+                    <div>
+                        <p class="structure-eyebrow"><span aria-hidden="true">◆</span> UKM-O POLITEKNIK NEGERI JEMBER</p>
+                        <h1 id="structure-title">Struktur Keanggotaan <span>&amp; Skuad</span></h1>
+                        <p class="structure-hero-description">
+                            Kenali jajaran pembina dan pelatih, serta anggota skuad putra dan putri UKM-O VOLIJE.
+                        </p>
+                    </div>
+                    <div class="structure-summary" aria-label="Jumlah anggota">
+                        <div><strong id="count-official">4</strong><span>Pembina &amp; Pelatih</span></div>
+                        <div><strong id="count-men">8</strong><span>Skuad Putra</span></div>
+                        <div><strong id="count-women">3</strong><span>Skuad Putri</span></div>
+                    </div>
+                </div>
             </div>
-            <!-- Navigasi Menu Halaman (Navigation Bar) -->
-            <nav>
-                <ul>
+        </section>
+
+        <div class="structure-container structure-content">
+            <section class="structure-controls" aria-label="Cari dan filter anggota">
+                <div class="structure-filter-list" role="group" aria-label="Filter kategori anggota">
+                    <button class="structure-filter is-active" type="button" data-filter="all" aria-pressed="true">
+                        Semua Anggota <span data-count="all">15</span>
+                    </button>
+                    <button class="structure-filter" type="button" data-filter="official" aria-pressed="false">
+                        Pembina &amp; Pelatih <span data-count="official">4</span>
+                    </button>
+                    <button class="structure-filter" type="button" data-filter="men" aria-pressed="false">
+                        Skuad Tim Putra <span data-count="men">8</span>
+                    </button>
+                    <button class="structure-filter" type="button" data-filter="women" aria-pressed="false">
+                        Skuad Tim Putri <span data-count="women">3</span>
+                    </button>
+                </div>
+                <label class="structure-search">
+                    <span class="structure-search-icon" aria-hidden="true">⌕</span>
+                    <span class="visually-hidden">Cari nama atau jabatan</span>
+                    <input id="structure-search" type="search" placeholder="Cari nama atau posisi..." autocomplete="off">
+                    <button id="clear-structure-search" type="button" aria-label="Hapus pencarian" hidden>&times;</button>
+                </label>
+            </section>
+
+            <p class="structure-hint"><span aria-hidden="true">i</span> Pilih kartu anggota untuk melihat informasi lebih lengkap.</p>
+
+            <section class="structure-roster-section" id="section-official" aria-labelledby="heading-official">
+                <div class="structure-section-heading">
+                    <div><span class="structure-section-mark is-gold"></span><div><h2 id="heading-official">Jajaran Pembina &amp; Pelatih</h2><p>Penasihat, pembina, dan pelatih UKM-O VOLIJE.</p></div></div>
+                    <span class="structure-section-count"><span data-visible-count="official">4</span> personel</span>
+                </div>
+                <div class="structure-roster-grid" id="grid-official"></div>
+            </section>
+
+            <section class="structure-roster-section" id="section-men" aria-labelledby="heading-men">
+                <div class="structure-section-heading">
+                    <div><span class="structure-section-mark is-blue"></span><div><h2 id="heading-men">Skuad Tim Putra</h2><p>Anggota dan pemain skuad putra UKM-O VOLIJE.</p></div></div>
+                    <span class="structure-section-count"><span data-visible-count="men">8</span> personel</span>
+                </div>
+                <div class="structure-roster-grid" id="grid-men"></div>
+            </section>
+
+            <section class="structure-roster-section" id="section-women" aria-labelledby="heading-women">
+                <div class="structure-section-heading">
+                    <div><span class="structure-section-mark is-sky"></span><div><h2 id="heading-women">Skuad Tim Putri</h2><p>Anggota dan pemain skuad putri UKM-O VOLIJE.</p></div></div>
+                    <span class="structure-section-count"><span data-visible-count="women">3</span> personel</span>
+                </div>
+                <div class="structure-roster-grid" id="grid-women"></div>
+            </section>
+
+            <section class="structure-empty" id="structure-empty" hidden aria-live="polite">
+                <span class="structure-empty-icon" aria-hidden="true">⌕</span>
+                <h2>Anggota tidak ditemukan</h2>
+                <p>Coba kata kunci lain, misalnya nama anggota, coach, setter, atau libero.</p>
+                <button type="button" id="reset-structure">Tampilkan Semua Anggota</button>
+            </section>
+        </div>
+    </main>
+
+    <dialog class="structure-dialog" aria-labelledby="member-dialog-name">
+        <div class="structure-dialog-content">
+            <button class="structure-dialog-close" type="button" aria-label="Tutup detail anggota">&times;</button>
+            <div class="structure-dialog-photo-wrap"><img class="structure-dialog-photo" src="" alt=""></div>
+            <div class="structure-dialog-info">
+                <p class="structure-dialog-category"></p>
+                <h2 id="member-dialog-name"></h2>
+                <p class="structure-dialog-role"></p>
+                <dl>
+                    <div class="structure-dialog-academic"><dt>Jurusan</dt><dd class="structure-dialog-major"></dd></div>
+                    <div class="structure-dialog-academic"><dt>Program Studi</dt><dd class="structure-dialog-program"></dd></div>
+                    <div><dt>Jabatan / Posisi</dt><dd class="structure-dialog-position"></dd></div>
+                </dl>
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="volije-footer">
+        <section class="footer-partner-zone" aria-label="Official partnership dan sponsorship">
+            <p class="partner-label">Official Partnership &amp; Sponsorship</p>
+            <div class="marquee-wrapper">
+                <div class="marquee-track">
+                    <div class="marquee-set">
+                        <div class="partner-item"><img src="img/logo/logo-volije.png" alt="Logo UKM-O VOLIJE"></div>
+                        <div class="partner-item"><img src="img/logo/polije.png" alt="Logo Politeknik Negeri Jember"></div>
+                        <div class="partner-item"><img src="img/logo/polije2.png" alt="Logo POLIJE"></div>
+                    </div>
+                    <div class="marquee-set" aria-hidden="true">
+                        <div class="partner-item"><img src="img/logo/logo-volije.png" alt=""></div>
+                        <div class="partner-item"><img src="img/logo/polije.png" alt=""></div>
+                        <div class="partner-item"><img src="img/logo/polije2.png" alt=""></div>
+                    </div>
+                    <div class="marquee-set" aria-hidden="true">
+                        <div class="partner-item"><img src="img/logo/logo-volije.png" alt=""></div>
+                        <div class="partner-item"><img src="img/logo/polije.png" alt=""></div>
+                        <div class="partner-item"><img src="img/logo/polije2.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="footer-main">
+            <div class="footer-col">
+                <div class="footer-logos">
+                    <img src="img/logo/logo-volije.png" alt="Logo UKM-O VOLIJE">
+                    <img src="img/logo/polije.png" alt="Logo Politeknik Negeri Jember">
+                    <img src="img/logo/polije2.png" alt="Logo POLIJE">
+                </div>
+                <h2 class="footer-org-name">UKM-O VOLIJE</h2>
+                <p class="footer-address">Unit Kegiatan Mahasiswa Olahraga Bola Voli<br>Politeknik Negeri Jember<br>Jl. Mastrip PO Box 164, Jember, Jawa Timur</p>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Navigasi</h3>
+                <ul class="footer-links">
                     <li><a href="index.html">Beranda</a></li>
                     <li><a href="profil.html">Profil UKM-O Volije</a></li>
                     <li><a href="struktur.html">Struktur Keanggotaan</a></li>
                     <li><a href="prestasi.html">Prestasi</a></li>
-                    <li class="dropdown">
-                        <a href="#" class="dropbtn">Materi Latihan ▾</a>
-                        <div class="dropdown-content">
-                            <a href="teknik-voli.html">Teknik Dasar Voli</a>
-                            <a href="teknik-fisik.html">Teknik Dasar Fisik</a>
-                        </div>
-                    </li>
-                    <li>
-                        <a href="pendaftaran.html">Informasi Pendaftaran</a>
-                    </li>
+                    <li><a href="pendaftaran.html">Informasi Pendaftaran</a></li>
                 </ul>
-            </nav>
-            <hr />
-        </header>
-        <main>
-            <section class="structure-section">
-                <h2>Struktur Keanggotaan</h2>
-                <ul class="member-grid">
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/coach/coach1.jpeg"
-                            alt="Foto Ade Dwi Darmawansyah"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Ade Dwi Darmawansyah</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Jabatan:</strong> Coach Tim Putra </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/coach/coach2.jpeg"
-                            alt="Foto Mohammad Azis"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Mohammad Azis</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Jabatan:</strong> Coach Tim Putri </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/coach/coach3.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Iwan Setiadi</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Jabatan:</strong> Penasihat/Penanggung Jawab </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/coach/coach4.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Wildan Alfikri</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Jabatan:</strong> Pembina</p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/iyan.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Iyan</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Ketua/Quicker </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/andre.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Andre</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Setter </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/damar.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Damar</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Setter </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/egi.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Egi</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Setter </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/irwan.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Irwan</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Quicker </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/rasya.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Rasya</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Opposite Hitter </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/rendy.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Rendy</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Setter </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/rojul.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Rojul</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Opposite Hitter </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/aqila.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Aqila</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Libero </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/lifia.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Lifia</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Opposite </p>
-                        </div>
-                    </li>
-                    <li class="member-card" role="button" tabindex="0" aria-haspopup="dialog">
-                        <img
-                            class="member-photo"
-                            src="img/anggota/nata.jpeg"
-                            alt="Foto Nama"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                        <div class="member-biodata">
-                            <h3>Nata</h3>
-                            <p><strong>Jurusan:</strong> -</p>
-                            <p><strong>Prodi:</strong> -</p>
-                            <p><strong>Line Up:</strong> Opposite </p>
-                        </div>
-                    </li>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Contact Person</h3>
+                <ul class="footer-contact">
+                    <li><a href="https://wa.me/6281259022815" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">☎</span><span>+62 812-5902-2815</span></a></li>
+                    <li><a href="https://instagram.com/volije_" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">◎</span><span>@volije_</span></a></li>
+                    <li><a href="https://tiktok.com/@volije" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true">♪</span><span>VOLIJE</span></a></li>
                 </ul>
-            </section>
-        </main>
-        <dialog class="member-modal" aria-labelledby="member-modal-name">
-            <div class="member-modal-content">
-                <button
-                    class="member-modal-close"
-                    type="button"
-                    aria-label="Tutup detail anggota"
-                >
-                    &times;
-                </button>
-                <img class="member-modal-photo" src="" alt="" />
-                <div class="member-modal-biodata">
-                    <h2 id="member-modal-name"></h2>
-                    <div class="member-modal-details"></div>
-                </div>
             </div>
-        </dialog>
-        <footer class="site-footer">
-            <div class="footer-logos">
-                <img src="img/logo/logo-volije.png" alt="Logo VOLIJE" />
-                <img src="img/logo/polije.png" alt="Logo POLIJE" />
-                <img src="img/logo/polije2.png" alt="Logo POLIJE2" />
+            <div class="footer-col">
+                <h3 class="footer-heading">Layanan &amp; Masukan</h3>
+                <p class="footer-feedback-text">Sampaikan pesan, kritik, atau saran melalui contact person UKM-O VOLIJE.</p>
+                <a class="footer-cta-btn" href="https://wa.me/6281259022815" target="_blank" rel="noopener noreferrer">Kirim Pesan Sekarang &rarr;</a>
             </div>
-            <section class="footer-contact" aria-label="Kontak VOLIJE">
-                <h2>Contact Person:</h2>
-                <a class="footer-contact-link" href="https://wa.me/6281259022815" target="_blank" rel="noopener noreferrer">
-                <span class="footer-icon footer-icon-whatsapp" aria-hidden="true">
-                    <img src="img/wa.png" alt="" />
-                </span>
-                <span>+62 812-5902-2815</span>
-            </a>
-                <a
-                    class="footer-contact-link"
-                    href="https://www.instagram.com/volije_?cplk=MXN0MmU2NnY3bWVkYg=="
-                >
-                    <span
-                        class="footer-icon footer-icon-instagram"
-                        aria-hidden="true"
-                    ></span>
-                    <span>@volije_</span>
-                </a>
-                <a class="footer-contact-link" href="https://www.tiktok.com/@volipolije?is_from_webapp=1&sender_device=pc">
-                    <span class="footer-icon footer-icon-tiktok" aria-hidden="true">
-                        <img src="img/logott.png" alt="" />
-                    </span>
-                    <span>VOLIJE</span>
-                </a>
-            </section>
-            <p class="footer-note">
-                Jika ada pesan, kesan, kritik dan saran atau ada artikel yang
-                kurang layak dipublikasikan. Silahkan hubungi saya melalui
-                contact person.
-            </p>
-        </footer>
-        <script>
-            const memberModal = document.querySelector(".member-modal");
-            const memberModalPhoto = memberModal.querySelector(".member-modal-photo");
-            const memberModalName = memberModal.querySelector("#member-modal-name");
-            const memberModalDetails = memberModal.querySelector(
-                ".member-modal-details",
-            );
-            const memberModalClose = memberModal.querySelector(
-                ".member-modal-close",
-            );
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <strong>UKM-O VOLIJE</strong> Politeknik Negeri Jember.</p>
+            <p class="footer-tagline">Satu Tim, Satu Tujuan, Satu Semangat untuk Meraih Prestasi!</p>
+        </div>
+    </footer>
 
-            document.querySelectorAll(".member-card").forEach((card) => {
-                const openMemberModal = () => {
-                    memberModal.classList.remove("is-closing");
-                    const photo = card.querySelector(".member-photo");
-                    const biodata = card.querySelector(".member-biodata");
-                    const name = biodata.querySelector("h3");
+    <script>
+        const roster = [
+            { name: "Ade Dwi Darmawansyah", category: "official", categoryLabel: "Pembina & Pelatih", role: "Coach Tim Putra", image: "img/coach/coach1.jpeg", major: "-", program: "-" },
+            { name: "Mohammad Azis", category: "official", categoryLabel: "Pembina & Pelatih", role: "Coach Tim Putri", image: "img/coach/coach2.jpeg", major: "-", program: "-" },
+            { name: "Iwan Setiadi", category: "official", categoryLabel: "Pembina & Pelatih", role: "Penasihat / Penanggung Jawab", image: "img/coach/coach3.jpeg", major: "-", program: "-" },
+            { name: "Wildan Alfikri", category: "official", categoryLabel: "Pembina & Pelatih", role: "Pembina", image: "img/coach/coach4.jpeg", major: "-", program: "-" },
+            { name: "Iyan", category: "men", categoryLabel: "Skuad Tim Putra", role: "Ketua / Quicker", image: "img/anggota/iyan.jpeg", major: "-", program: "-" },
+            { name: "Andre", category: "men", categoryLabel: "Skuad Tim Putra", role: "Setter", image: "img/anggota/andre.jpeg", major: "-", program: "-" },
+            { name: "Damar", category: "men", categoryLabel: "Skuad Tim Putra", role: "Setter", image: "img/anggota/damar.jpeg", major: "-", program: "-" },
+            { name: "Egi", category: "men", categoryLabel: "Skuad Tim Putra", role: "Setter", image: "img/anggota/egi.jpeg", major: "-", program: "-" },
+            { name: "Irwan", category: "men", categoryLabel: "Skuad Tim Putra", role: "Quicker", image: "img/anggota/irwan.jpeg", major: "-", program: "-" },
+            { name: "Rasya", category: "men", categoryLabel: "Skuad Tim Putra", role: "Opposite Hitter", image: "img/anggota/rasya.jpeg", major: "-", program: "-" },
+            { name: "Rendy", category: "men", categoryLabel: "Skuad Tim Putra", role: "Setter", image: "img/anggota/rendy.jpeg", major: "-", program: "-" },
+            { name: "Rojul", category: "men", categoryLabel: "Skuad Tim Putra", role: "Opposite Hitter", image: "img/anggota/rojul.jpeg", major: "-", program: "-" },
+            { name: "Aqila", category: "women", categoryLabel: "Skuad Tim Putri", role: "Libero", image: "img/anggota/aqila.jpeg", major: "-", program: "-" },
+            { name: "Lifia", category: "women", categoryLabel: "Skuad Tim Putri", role: "Opposite", image: "img/anggota/lifia.jpeg", major: "-", program: "-" },
+            { name: "Nata", category: "women", categoryLabel: "Skuad Tim Putri", role: "Opposite", image: "img/anggota/nata.jpeg", major: "-", program: "-" }
+        ];
 
-                    memberModalPhoto.src = photo.currentSrc || photo.src;
-                    memberModalPhoto.alt = photo.alt;
-                    memberModalName.textContent = name.textContent;
-                    memberModalDetails.innerHTML =
-                        biodata.querySelectorAll("p").length
-                            ? Array.from(biodata.querySelectorAll("p"))
-                                  .map((item) => item.outerHTML)
-                                  .join("")
-                            : "";
+        const categoryNames = { official: "Pembina & Pelatih", men: "Skuad Tim Putra", women: "Skuad Tim Putri" };
+        const categoryGrids = {
+            official: document.querySelector("#grid-official"),
+            men: document.querySelector("#grid-men"),
+            women: document.querySelector("#grid-women")
+        };
+        const searchInput = document.querySelector("#structure-search");
+        const clearSearchButton = document.querySelector("#clear-structure-search");
+        const emptyState = document.querySelector("#structure-empty");
+        const memberDialog = document.querySelector(".structure-dialog");
+        let activeCategory = "all";
 
-                    memberModal.showModal();
-                };
+        function renderRoster() {
+            const query = searchInput.value.trim().toLocaleLowerCase("id");
+            const counts = { official: 0, men: 0, women: 0 };
+            Object.values(categoryGrids).forEach((grid) => { grid.replaceChildren(); });
 
-                card.addEventListener("click", openMemberModal);
-                card.addEventListener("keydown", (event) => {
-                    if (event.key === "Enter" || event.key === " ") {
-                        event.preventDefault();
-                        openMemberModal();
-                    }
+            roster.forEach((member) => {
+                const matchesCategory = activeCategory === "all" || member.category === activeCategory;
+                const matchesQuery = `${member.name} ${member.role} ${member.categoryLabel}`.toLocaleLowerCase("id").includes(query);
+                if (!matchesCategory || !matchesQuery) return;
+
+                counts[member.category] += 1;
+                const card = document.createElement("article");
+                card.className = "structure-member-card";
+
+                const button = document.createElement("button");
+                button.className = "structure-member-open";
+                button.type = "button";
+                button.setAttribute("aria-label", `Lihat detail ${member.name}`);
+                button.addEventListener("click", () => openMemberDialog(member));
+
+                const photoWrap = document.createElement("span");
+                photoWrap.className = "structure-member-photo-wrap";
+                const photo = document.createElement("img");
+                photo.className = "structure-member-photo";
+                photo.src = member.image;
+                photo.alt = `Foto ${member.name}`;
+                photo.loading = "lazy";
+                photo.decoding = "async";
+                photoWrap.append(photo);
+
+                const details = document.createElement("span");
+                details.className = "structure-member-details";
+                const badge = document.createElement("span");
+                badge.className = `structure-member-badge is-${member.category}`;
+                badge.textContent = member.categoryLabel;
+                const name = document.createElement("span");
+                name.className = "structure-member-name";
+                name.textContent = member.name;
+                const role = document.createElement("span");
+                role.className = "structure-member-role";
+                role.textContent = member.role;
+                const action = document.createElement("span");
+                action.className = "structure-member-action";
+                const actionLabel = document.createElement("span");
+                actionLabel.textContent = "Lihat Profil Detail";
+                const actionArrow = document.createElement("span");
+                actionArrow.setAttribute("aria-hidden", "true");
+                actionArrow.textContent = "→";
+                action.append(actionLabel, actionArrow);
+                details.append(badge, name, role, action);
+                button.append(photoWrap, details);
+                card.append(button);
+                categoryGrids[member.category].append(card);
+            });
+
+            Object.keys(counts).forEach((category) => {
+                const section = document.querySelector(`#section-${category}`);
+                section.hidden = counts[category] === 0;
+                document.querySelector(`[data-visible-count="${category}"]`).textContent = counts[category];
+            });
+            emptyState.hidden = Object.values(counts).some((count) => count > 0);
+            clearSearchButton.hidden = searchInput.value.length === 0;
+        }
+
+        function openMemberDialog(member) {
+            memberDialog.querySelector(".structure-dialog-photo").src = member.image;
+            memberDialog.querySelector(".structure-dialog-photo").alt = `Foto ${member.name}`;
+            memberDialog.querySelector(".structure-dialog-category").textContent = member.categoryLabel;
+            memberDialog.querySelector("#member-dialog-name").textContent = member.name;
+            memberDialog.querySelector(".structure-dialog-role").textContent = member.role;
+            memberDialog.querySelector(".structure-dialog-major").textContent = member.major;
+            memberDialog.querySelector(".structure-dialog-program").textContent = member.program;
+            memberDialog.querySelector(".structure-dialog-position").textContent = member.role;
+            memberDialog.querySelectorAll(".structure-dialog-academic").forEach((detail) => {
+                detail.hidden = member.category === "official";
+            });
+            memberDialog.showModal();
+        }
+
+        document.querySelectorAll(".structure-filter").forEach((button) => {
+            button.addEventListener("click", () => {
+                activeCategory = button.dataset.filter;
+                document.querySelectorAll(".structure-filter").forEach((filter) => {
+                    const selected = filter === button;
+                    filter.classList.toggle("is-active", selected);
+                    filter.setAttribute("aria-pressed", String(selected));
                 });
+                renderRoster();
             });
+        });
 
-            const closeMemberModal = () => {
-                if (!memberModal.open || memberModal.classList.contains("is-closing")) {
-                    return;
-                }
-
-                memberModal.classList.add("is-closing");
-                window.setTimeout(() => {
-                    memberModal.close();
-                    memberModal.classList.remove("is-closing");
-                }, 220);
-            };
-
-            memberModalClose.addEventListener("click", () => {
-                closeMemberModal();
+        searchInput.addEventListener("input", renderRoster);
+        clearSearchButton.addEventListener("click", () => {
+            searchInput.value = "";
+            renderRoster();
+            searchInput.focus();
+        });
+        document.querySelector("#reset-structure").addEventListener("click", () => {
+            searchInput.value = "";
+            activeCategory = "all";
+            document.querySelectorAll(".structure-filter").forEach((button) => {
+                const selected = button.dataset.filter === "all";
+                button.classList.toggle("is-active", selected);
+                button.setAttribute("aria-pressed", String(selected));
             });
+            renderRoster();
+        });
+        document.querySelector(".structure-dialog-close").addEventListener("click", () => memberDialog.close());
+        memberDialog.addEventListener("click", (event) => {
+            if (event.target === memberDialog) memberDialog.close();
+        });
 
-            memberModal.addEventListener("click", (event) => {
-                if (event.target === memberModal) {
-                    closeMemberModal();
-                }
-            });
+        const menuButton = document.querySelector(".modern-menu-button");
+        const navigation = document.querySelector(".modern-navigation");
+        menuButton.addEventListener("click", () => {
+            const isOpen = navigation.classList.toggle("is-open");
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+        });
 
-            memberModal.addEventListener("cancel", (event) => {
-                event.preventDefault();
-                closeMemberModal();
-            });
-        </script>
-    </body>
+        document.querySelector("#count-official").textContent = roster.filter((member) => member.category === "official").length;
+        document.querySelector("#count-men").textContent = roster.filter((member) => member.category === "men").length;
+        document.querySelector("#count-women").textContent = roster.filter((member) => member.category === "women").length;
+        document.querySelectorAll("[data-count]").forEach((count) => {
+            count.textContent = count.dataset.count === "all"
+                ? roster.length
+                : roster.filter((member) => member.category === count.dataset.count).length;
+        });
+        renderRoster();
+    </script>
+</body>
 </html>
